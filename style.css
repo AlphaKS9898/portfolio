@@ -1,0 +1,135 @@
+/* Style global */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #87CEEB;
+  padding: 20px;
+  text-align: center;
+  border-radius: 0 0 20px 20px;
+  animation: slide-down 1s ease-out;
+}
+
+header h1 {
+  margin: 0;
+  color: #fff;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #333;
+}
+
+/* Sections */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* Cartes projets */
+.card {
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px;
+  display: inline-block;
+  width: 250px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fade-in-up 1s ease-out;
+
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Formulaire */
+form input, form textarea, form button {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+form button {
+  background-color: #87CEEB;
+  color: #fff;
+  font-size: larger;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+form button:hover {
+  background-color: #5aaed6;;
+  transform: scale(1.1);
+  color: black;
+   font-size: larger;
+  font-weight: bold;
+  
+}
+
+/* Footer */
+footer {
+  background-color: #87CEEB;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  border-radius: 40px 40px 0 0;
+  animation: slide-up 1s ease-out;
+}
+
+
+footer p {
+  margin: 5px 0;
+
+}
+
+/* Animations */
+.fade-in {
+  opacity: 0;
+  animation: fade-in 1.5s forwards;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-down {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
